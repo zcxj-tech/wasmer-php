@@ -2,6 +2,12 @@
 // 路由处理
 $path = $_SERVER['REQUEST_URI'];
 
+// 如果请求的是 /api，则转发到 api 目录
+if (strpos($path, '/api') === 0) {
+    include __DIR__ . '/api/index.php';
+    exit;
+}
+
 // 否则，返回 index.html 文件
 $indexPath = __DIR__ . '/index.html';
 
