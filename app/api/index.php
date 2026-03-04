@@ -1,7 +1,7 @@
 <?php
 header('Content-Type: application/json');
 
-// 获取系统信息
+// 系统信息接口
 $systemInfo = [
     'php_version' => phpversion(),
     'server_software' => $_SERVER['SERVER_SOFTWARE'],
@@ -11,6 +11,5 @@ $systemInfo = [
     'datetime' => date('Y-m-d H:i:s')
 ];
 
-// 返回 JSON 响应
 echo json_encode($systemInfo, JSON_PRETTY_PRINT);
 ?>
